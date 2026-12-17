@@ -1,0 +1,30 @@
+{
+  "source": "HYPE_ASYMMETRIC_RISK_FINAL_2026-11-12.md",
+  "source_blob": "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+  "n": 67,
+  "w": 33,
+  "l": 34,
+  "assumptions": "Rounded group means at 5x, scaled linearly to constant account exposure. Jensen upper bound conditional on rounded means and identical trades; extra gap reserve only reduces sizing, not realized PnL. Not replay, no funding or additional realized slippage. Formula 100*(1+0.1416*x/5)^33*(1-0.0437*x/5)^34.",
+  "rows": [
+    {
+      "exposure": 0.2173913043478261,
+      "jensen_upper": 114.78388678759599,
+      "arithmetic_mean_return": 0.002068137573004543
+    },
+    {
+      "exposure": 0.4347826086956522,
+      "jensen_upper": 131.57450668115095,
+      "arithmetic_mean_return": 0.004136275146009086
+    },
+    {
+      "exposure": 0.15151515151515152,
+      "jensen_upper": 110.1026569515569,
+      "arithmetic_mean_return": 0.0014414292175486203
+    },
+    {
+      "exposure": 0.30303030303030304,
+      "jensen_upper": 121.1457015922433,
+      "arithmetic_mean_return": 0.0028828584350972406
+    }
+  ]
+}
