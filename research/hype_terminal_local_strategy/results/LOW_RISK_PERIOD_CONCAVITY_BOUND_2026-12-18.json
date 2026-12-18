@@ -1,0 +1,41 @@
+{
+  "source_blob": "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+  "method": "For identical sequential net notional returns and constant exposure scaling a in (0,1), log(1+a*r)>=a*log(1+r). Thus original period equity ratio raised to a is a LOWER bound, conditional on unchanged fills and costs. No extra realized slippage/funding included. Reserve 0.5% only reduces sizing. Not replay.",
+  "rows": [
+    {
+      "period": "May",
+      "net_return": 3.7150999999999996,
+      "lower_bound_factor_0_25": 1.0481147079750932,
+      "lower_bound_factor_0_5": 1.0985444410737149
+    },
+    {
+      "period": "Jul12-Aug07",
+      "net_return": 0.6016627431019492,
+      "lower_bound_factor_0_25": 1.0143763693338081,
+      "lower_bound_factor_0_5": 1.0289594186628384
+    },
+    {
+      "period": "Aug08-Sep01",
+      "net_return": -0.22759533898305084,
+      "lower_bound_factor_0_25": 0.9922048833442637,
+      "lower_bound_factor_0_5": 0.984470530532204
+    },
+    {
+      "period": "Sep01-Oct01",
+      "net_return": 0.7778577796063908,
+      "lower_bound_factor_0_25": 1.0175895464029792,
+      "lower_bound_factor_0_5": 1.035488484948621
+    },
+    {
+      "period": "Oct04-Nov03",
+      "net_return": 0.2620870537866662,
+      "lower_bound_factor_0_25": 1.0070784724415278,
+      "lower_bound_factor_0_5": 1.014207049655161
+    }
+  ],
+  "total_lower_bound": [
+    108.10486738298819,
+    116.86662351893465
+  ],
+  "limitations": "Rounded original equity values; periods not calendar months; no MTM or independent forward; no detector changes."
+}
