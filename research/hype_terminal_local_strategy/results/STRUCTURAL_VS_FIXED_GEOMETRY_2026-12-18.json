@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-18",
+  "kind": "aggregate geometry audit, not replay",
+  "source_blobs": [
+    "54865475546c10cd555199c65a2a81ce0f14aab7",
+    "be76b9a61c86ec59c94b885eea4b15ee97cc1c05"
+  ],
+  "median_structural_distance": 0.0314,
+  "median_oracle_target": 0.02046,
+  "ratio_of_medians": 0.6515923566878982,
+  "round_trip_cost": 0.0015,
+  "net_ratio_of_medians": 0.5762917933130699,
+  "rows": [
+    {
+      "risk": 0.0025,
+      "structural_exposure": 0.07598784194528876,
+      "fixed_exposure": 0.2173913043478261,
+      "structural_loss_if_fixed_sizing": 0.007152173913043478
+    },
+    {
+      "risk": 0.005,
+      "structural_exposure": 0.15197568389057753,
+      "fixed_exposure": 0.4347826086956522,
+      "structural_loss_if_fixed_sizing": 0.014304347826086956
+    }
+  ],
+  "limitations": "Ratio of medians is not median R. No matched trade ledger; cannot attribute 22 fixed-cut exits to exact individual oracle paths. No funding/slippage included; sizing is illustrative, not safe execution certification. No new replay or detector changes."
+}
