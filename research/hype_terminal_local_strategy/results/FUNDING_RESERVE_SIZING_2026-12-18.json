@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18",
+  "kind": "scenario_only_not_replay",
+  "source": "HYPE_ASYMMETRIC_RISK_FINAL_2026-11-12.md",
+  "assumptions": {
+    "stop_pct": 1,
+    "roundtrip_pct": 0.15,
+    "funding_reserve_pct": 0.12,
+    "funding_scenario": "12 settlements at 0.01% adverse each; not historical",
+    "formula": "exposure = risk_pct / (stop_pct + roundtrip_pct + gap_pct + funding_reserve_pct)"
+  },
+  "rows": [
+    {
+      "risk_pct": 0.25,
+      "gap_pct": 0,
+      "funding_reserve_pct": 0.12,
+      "exposure": 0.19685039370078738,
+      "loss_6_pct": 1.4906561914647898,
+      "loss_if_gap_doubles_pct": 0.24999999999999997
+    },
+    {
+      "risk_pct": 0.25,
+      "gap_pct": 0.5,
+      "funding_reserve_pct": 0.12,
+      "exposure": 0.14124293785310735,
+      "loss_6_pct": 1.4906561914647898,
+      "loss_if_gap_doubles_pct": 0.3206214689265537
+    },
+    {
+      "risk_pct": 0.25,
+      "gap_pct": 1,
+      "funding_reserve_pct": 0.12,
+      "exposure": 0.11013215859030837,
+      "loss_6_pct": 1.4906561914647898,
+      "loss_if_gap_doubles_pct": 0.36013215859030834
+    },
+    {
+      "risk_pct": 0.25,
+      "gap_pct": 2,
+      "funding_reserve_pct": 0.12,
+      "exposure": 0.0764525993883792,
+      "loss_6_pct": 1.4906561914647898,
+      "loss_if_gap_doubles_pct": 0.4029051987767584
+    },
+    {
+      "risk_pct": 0.5,
+      "gap_pct": 0,
+      "funding_reserve_pct": 0.12,
+      "exposure": 0.39370078740157477,
+      "loss_6_pct": 2.9627490643734378,
+      "loss_if_gap_doubles_pct": 0.49999999999999994
+    },
+    {
+      "risk_pct": 0.5,
+      "gap_pct": 0.5,
+      "funding_reserve_pct": 0.12,
+      "exposure": 0.2824858757062147,
+      "loss_6_pct": 2.9627490643734378,
+      "loss_if_gap_doubles_pct": 0.6412429378531074
+    },
+    {
+      "risk_pct": 0.5,
+      "gap_pct": 1,
+      "funding_reserve_pct": 0.12,
+      "exposure": 0.22026431718061673,
+      "loss_6_pct": 2.9627490643734378,
+      "loss_if_gap_doubles_pct": 0.7202643171806167
+    },
+    {
+      "risk_pct": 0.5,
+      "gap_pct": 2,
+      "funding_reserve_pct": 0.12,
+      "exposure": 0.1529051987767584,
+      "loss_6_pct": 2.9627490643734378,
+      "loss_if_gap_doubles_pct": 0.8058103975535168
+    }
+  ]
+}
