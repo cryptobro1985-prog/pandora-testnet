@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-18",
+  "kind": "analytic stress only, not replay",
+  "source_blob": "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+  "source_max_loss_streak": 6,
+  "formula": "exposure=risk/(0.01+0.0015+gap); six_stop_drawdown=1-(1-risk)^6; loss_if_gap_doubles=exposure*(0.0115+2*gap)",
+  "funding": "excluded; scenario assumptions not measured",
+  "rows": [
+    {
+      "risk": 0.0025,
+      "gap": 0.005,
+      "exposure": 0.15151515151515152,
+      "six_stop_drawdown": 0.014906561914647898,
+      "loss_if_gap_doubles": 0.0032575757575757573,
+      "margin_at_25x": 0.006060606060606061
+    },
+    {
+      "risk": 0.0025,
+      "gap": 0.01,
+      "exposure": 0.11627906976744187,
+      "six_stop_drawdown": 0.014906561914647898,
+      "loss_if_gap_doubles": 0.003662790697674419,
+      "margin_at_25x": 0.004651162790697675
+    },
+    {
+      "risk": 0.0025,
+      "gap": 0.02,
+      "exposure": 0.07936507936507936,
+      "six_stop_drawdown": 0.014906561914647898,
+      "loss_if_gap_doubles": 0.004087301587301587,
+      "margin_at_25x": 0.0031746031746031746
+    },
+    {
+      "risk": 0.005,
+      "gap": 0.005,
+      "exposure": 0.30303030303030304,
+      "six_stop_drawdown": 0.029627490643734378,
+      "loss_if_gap_doubles": 0.006515151515151515,
+      "margin_at_25x": 0.012121212121212121
+    },
+    {
+      "risk": 0.005,
+      "gap": 0.01,
+      "exposure": 0.23255813953488375,
+      "six_stop_drawdown": 0.029627490643734378,
+      "loss_if_gap_doubles": 0.007325581395348838,
+      "margin_at_25x": 0.00930232558139535
+    },
+    {
+      "risk": 0.005,
+      "gap": 0.02,
+      "exposure": 0.15873015873015872,
+      "six_stop_drawdown": 0.029627490643734378,
+      "loss_if_gap_doubles": 0.008174603174603175,
+      "margin_at_25x": 0.006349206349206349
+    }
+  ]
+}
