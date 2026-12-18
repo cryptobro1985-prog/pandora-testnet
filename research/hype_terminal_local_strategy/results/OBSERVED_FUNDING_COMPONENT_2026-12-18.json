@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-18",
+  "kind": "observed funding component audit, not trade replay",
+  "source": "https://pandabull.io/perpetuals-funding/bybit/HYPEUSDT",
+  "start": "2026-12-12T16:00:00Z",
+  "end": "2026-12-18T00:00:00Z",
+  "interval_hours": 8,
+  "rates_pct": [
+    -0.0047,
+    0.0033,
+    0.0064,
+    0.01,
+    0.01,
+    0.01,
+    0.0002,
+    -0.0006,
+    -0.0021,
+    0.0063,
+    0.0029,
+    -0.0072,
+    0.003,
+    0.01,
+    0.01,
+    0.01
+  ],
+  "sum_pct": 0.0675,
+  "windows": [
+    {
+      "settlements": 3,
+      "min_pct": -0.0024999999999999996,
+      "max_pct": 0.03
+    },
+    {
+      "settlements": 6,
+      "min_pct": -0.0004999999999999996,
+      "max_pct": 0.039900000000000005
+    },
+    {
+      "settlements": 12,
+      "min_pct": 0.0345,
+      "max_pct": 0.052500000000000005
+    }
+  ],
+  "constant_notional_assumption": true,
+  "long_cashflow_pct": -0.0675,
+  "short_cashflow_pct": 0.0675,
+  "baseline_blob": "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+  "limitations": "Third-party published rates; no mark notional or matched trade timestamps. No historical strategy replay, no forward performance, no liquidation claim. D250 unchanged. Funding windows descriptive only, not fitted thresholds."
+}
