@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-18",
+  "kind": "analytic stress test, not replay",
+  "source_blobs": [
+    "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+    "54865475546c10cd555199c65a2a81ce0f14aab7"
+  ],
+  "formula": "exposure=risk/(stop+0.0015+0.005); stressed loss=exposure*(stop+0.0015+0.01)",
+  "rows": [
+    {
+      "risk": 0.0025,
+      "stop": 0.003,
+      "exposure": 0.2631578947368421,
+      "loss_if_gap_1pct": 0.0038157894736842103,
+      "max_funding_cost_before_budget_exceeded": 0
+    },
+    {
+      "risk": 0.0025,
+      "stop": 0.005,
+      "exposure": 0.2173913043478261,
+      "loss_if_gap_1pct": 0.003586956521739131,
+      "max_funding_cost_before_budget_exceeded": 0
+    },
+    {
+      "risk": 0.0025,
+      "stop": 0.01,
+      "exposure": 0.15151515151515152,
+      "loss_if_gap_1pct": 0.0032575757575757573,
+      "max_funding_cost_before_budget_exceeded": 0
+    },
+    {
+      "risk": 0.005,
+      "stop": 0.003,
+      "exposure": 0.5263157894736842,
+      "loss_if_gap_1pct": 0.007631578947368421,
+      "max_funding_cost_before_budget_exceeded": 0
+    },
+    {
+      "risk": 0.005,
+      "stop": 0.005,
+      "exposure": 0.4347826086956522,
+      "loss_if_gap_1pct": 0.007173913043478262,
+      "max_funding_cost_before_budget_exceeded": 0
+    },
+    {
+      "risk": 0.005,
+      "stop": 0.01,
+      "exposure": 0.30303030303030304,
+      "loss_if_gap_1pct": 0.006515151515151515,
+      "max_funding_cost_before_budget_exceeded": 0
+    }
+  ],
+  "limitation": "Funding not included; structural stop distances hypothetical; no trade paths. Narrower stop increases gap sensitivity at fixed risk. No change to frozen rules."
+}
