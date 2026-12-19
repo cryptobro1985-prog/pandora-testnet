@@ -1,0 +1,74 @@
+{
+  "source_blob": "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+  "kind": "analytical sensitivity, not trade replay",
+  "stop": 0.01,
+  "roundtrip_cost": 0.0015,
+  "formula": "exposure = risk/(stop+roundtrip_cost+gap); sixLossDD=1-(1-risk)^6",
+  "rows": [
+    {
+      "risk": 0.0025,
+      "gap": 0,
+      "exposure": 0.2173913043478261,
+      "notional100": 21.73913043478261,
+      "sixLossDD": 0.014906561914647898,
+      "actualRiskIfSizedWithoutGap": 0.0025
+    },
+    {
+      "risk": 0.0025,
+      "gap": 0.0025,
+      "exposure": 0.17857142857142858,
+      "notional100": 17.857142857142858,
+      "sixLossDD": 0.014906561914647898,
+      "actualRiskIfSizedWithoutGap": 0.0030434782608695656
+    },
+    {
+      "risk": 0.0025,
+      "gap": 0.005,
+      "exposure": 0.15151515151515152,
+      "notional100": 15.151515151515152,
+      "sixLossDD": 0.014906561914647898,
+      "actualRiskIfSizedWithoutGap": 0.0035869565217391303
+    },
+    {
+      "risk": 0.0025,
+      "gap": 0.01,
+      "exposure": 0.11627906976744187,
+      "notional100": 11.627906976744187,
+      "sixLossDD": 0.014906561914647898,
+      "actualRiskIfSizedWithoutGap": 0.004673913043478261
+    },
+    {
+      "risk": 0.005,
+      "gap": 0,
+      "exposure": 0.4347826086956522,
+      "notional100": 43.47826086956522,
+      "sixLossDD": 0.029627490643734378,
+      "actualRiskIfSizedWithoutGap": 0.005
+    },
+    {
+      "risk": 0.005,
+      "gap": 0.0025,
+      "exposure": 0.35714285714285715,
+      "notional100": 35.714285714285715,
+      "sixLossDD": 0.029627490643734378,
+      "actualRiskIfSizedWithoutGap": 0.006086956521739131
+    },
+    {
+      "risk": 0.005,
+      "gap": 0.005,
+      "exposure": 0.30303030303030304,
+      "notional100": 30.303030303030305,
+      "sixLossDD": 0.029627490643734378,
+      "actualRiskIfSizedWithoutGap": 0.007173913043478261
+    },
+    {
+      "risk": 0.005,
+      "gap": 0.01,
+      "exposure": 0.23255813953488375,
+      "notional100": 23.255813953488374,
+      "sixLossDD": 0.029627490643734378,
+      "actualRiskIfSizedWithoutGap": 0.009347826086956522
+    }
+  ],
+  "limitations": "Gap scenarios hypothetical; funding excluded; no trade ledger, mark price or fills; no liquidation claim; D250 unchanged."
+}
