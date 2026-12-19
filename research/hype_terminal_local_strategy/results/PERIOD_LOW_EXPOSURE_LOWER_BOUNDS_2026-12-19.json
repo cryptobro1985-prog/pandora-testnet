@@ -1,0 +1,37 @@
+{
+  "source_blob": "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+  "method": "For identical sequential net notional returns r, log(1+a*r)>=a/5*log(1+5*r) for 0<=a<=5. Period return lower bound = (end/start)^(a/5)-1. a=risk_percent/1.15. Rounded source equity.",
+  "rows": [
+    {
+      "period": "May",
+      "baseline_return": 3.7150999999999996,
+      "lower_025": 0.0697497985860056,
+      "lower_050": 0.14436463157479928
+    },
+    {
+      "period": "Jul12-Aug07",
+      "baseline_return": 0.6016627431019492,
+      "lower_025": 0.0206912564659274,
+      "lower_050": 0.041810641025993744
+    },
+    {
+      "period": "Aug08-Sep01",
+      "baseline_return": -0.22759533898305084,
+      "lower_025": -0.011165317084529058,
+      "lower_050": -0.022205969863460018
+    },
+    {
+      "period": "Sep01-Oct01",
+      "baseline_return": 0.7778577796063908,
+      "lower_025": 0.02533335992459662,
+      "lower_050": 0.051308498974262706
+    },
+    {
+      "period": "Oct04-Nov03",
+      "baseline_return": 0.2620870537866662,
+      "lower_025": 0.010171676513198724,
+      "lower_050": 0.020446816029486392
+    }
+  ],
+  "limitations": "Not replay; constant exposure, same fills and linear costs, no extra funding or gap, no MTM or independent forward. Negative lower bound does not establish negative actual return. No detector changes."
+}
