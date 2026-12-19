@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-19",
+  "kind": "analytic stress test, not replay",
+  "source_blob": "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+  "formula": "exposure = risk/(0.01+0.0015+gap); gap is additional adverse execution fraction, not observed; funding excluded",
+  "rows": [
+    {
+      "gap": 0,
+      "exposure025": 0.2173913043478261,
+      "exposure05": 0.4347826086956522,
+      "actualRiskUnbuffered05": 0.005
+    },
+    {
+      "gap": 0.001,
+      "exposure025": 0.19999999999999998,
+      "exposure05": 0.39999999999999997,
+      "actualRiskUnbuffered05": 0.005434782608695652
+    },
+    {
+      "gap": 0.0025,
+      "exposure025": 0.17857142857142858,
+      "exposure05": 0.35714285714285715,
+      "actualRiskUnbuffered05": 0.006086956521739131
+    },
+    {
+      "gap": 0.005,
+      "exposure025": 0.15151515151515152,
+      "exposure05": 0.30303030303030304,
+      "actualRiskUnbuffered05": 0.007173913043478261
+    },
+    {
+      "gap": 0.01,
+      "exposure025": 0.11627906976744187,
+      "exposure05": 0.23255813953488375,
+      "actualRiskUnbuffered05": 0.009347826086956522
+    }
+  ],
+  "limitations": "No per-trade ledger, no MTM or liquidation validation. D250 unchanged. Structural closer stop remains baseline."
+}
