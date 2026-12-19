@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-19",
+  "kind": "aggregate fixed exposure bounds, not replay",
+  "source_blob": "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+  "assumptions": "Same 67 sequential net notional returns, linear scaling, no changed fills or costs, 1% cut plus 0.15% cost, no gap/funding beyond baseline. Lower bound by concavity of sum log(1+exposure*r) between zero and 3x; upper bound log(1+x)<=x using rounded group means (approximate). Fixed exposure, not per-trade structural risk sizing.",
+  "rows": [
+    {
+      "risk": 0.0025,
+      "exposure": 0.2173913043478261,
+      "arithmetic_mean_net_return": 0.002068137573004543,
+      "geometric_lower_bound_final": 112.86325271872076,
+      "geometric_upper_bound_final": 114.8624589426815
+    },
+    {
+      "risk": 0.005,
+      "exposure": 0.4347826086956522,
+      "arithmetic_mean_net_return": 0.004136275146009086,
+      "geometric_lower_bound_final": 127.38113814249827,
+      "geometric_upper_bound_final": 131.93384474359195
+    }
+  ]
+}
