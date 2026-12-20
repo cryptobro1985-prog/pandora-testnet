@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-20",
+  "type": "aggregate_only_jensen_bound_not_replay",
+  "source_blob": "be76b9a61c86ec59c94b885eea4b15ee97cc1c05",
+  "assumptions": "33 wins 34 losses inferred from rounded 49.25%; rounded group mean returns 14.16% and -4.37% at 5x; fixed exposure scaled linearly; gap is sizing reserve only, not charged to returns; funding and realized gap not measured. Jensen upper bound conditional on group means, not guaranteed or exact due to rounding. No individual paths.",
+  "formula": "x=r/(0.01+0.0015+gap); w=0.1416*x/5; l=-0.0437*x/5; upper=100*(1+w)^33*(1+l)^34",
+  "rows": [
+    {
+      "risk": 0.0025,
+      "gap": 0,
+      "exposure": 0.2173913043478261,
+      "aggregate_geometric_upper_bound": 114.78388678759619,
+      "mean_net_equity_return": 0.002068137573004543,
+      "break_even_win_rate": 0.23583378305450622
+    },
+    {
+      "risk": 0.0025,
+      "gap": 0.0025,
+      "exposure": 0.17857142857142858,
+      "aggregate_geometric_upper_bound": 112.00344135308373,
+      "mean_net_equity_return": 0.0016988272921108743,
+      "break_even_win_rate": 0.23583378305450622
+    },
+    {
+      "risk": 0.0025,
+      "gap": 0.005,
+      "exposure": 0.15151515151515152,
+      "aggregate_geometric_upper_bound": 110.10265695155688,
+      "mean_net_equity_return": 0.0014414292175486203,
+      "break_even_win_rate": 0.2358337830545062
+    },
+    {
+      "risk": 0.005,
+      "gap": 0,
+      "exposure": 0.4347826086956522,
+      "aggregate_geometric_upper_bound": 131.57450668115146,
+      "mean_net_equity_return": 0.004136275146009086,
+      "break_even_win_rate": 0.23583378305450622
+    },
+    {
+      "risk": 0.005,
+      "gap": 0.0025,
+      "exposure": 0.35714285714285715,
+      "aggregate_geometric_upper_bound": 125.33252776481962,
+      "mean_net_equity_return": 0.0033976545842217486,
+      "break_even_win_rate": 0.23583378305450622
+    },
+    {
+      "risk": 0.005,
+      "gap": 0.005,
+      "exposure": 0.30303030303030304,
+      "aggregate_geometric_upper_bound": 121.14570159224326,
+      "mean_net_equity_return": 0.0028828584350972406,
+      "break_even_win_rate": 0.2358337830545062
+    }
+  ]
+}
